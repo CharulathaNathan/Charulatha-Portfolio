@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="css/about.css">
+<!--<link rel="stylesheet" href="css/skins/color-1.css">-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+<link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
+<link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
+<link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
+<link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
+<link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled>
+<link rel="stylesheet" href="css/style-switcher.css">
+
+<script>
+(function () {
+    const theme = localStorage.getItem("theme");
+    const color = localStorage.getItem("color");
+
+    if (theme === "light") {
+      document.documentElement.classList.remove("dark");
+      document.documentElement.classList.add("light");
+    } else {
+      document.documentElement.classList.add("dark");
+      document.documentElement.classList.remove("light");
+    }
+
+    if (color) {
+      document.documentElement.setAttribute("data-color", color);
+    }
+  })();
+
+</script>
+
+</head>
+<body>
+    <div class="main-container">
+        <div class="aside">
+            <div class="logo">
+                <a href="#"><span>C</span>haru</a>
+            </div>
+            <div class="nav-toggler">
+                <span></span>
+            </div>
+            <ul class="nav">
+                <li><a href="index.html"><i class="fa fa-home"></i>Home</a></li>
+                <li><a href="about.html" class="active"><i class="fa fa-user"></i>About</a></li>
+                <li><a href="edu.html"><i class="fa fa-graduation-cap"></i>Education</a></li>
+                <li><a href="skills.html"><i class="fa fa-list"></i>Skills</a></li>
+                <li><a href="projects.html"><i class="fa fa-briefcase"></i>Projects</a></li>
+                <li><a href="contact.html"><i class="fa fa-comments"></i>Contact</a></li>
+            </ul>
+        </div>
+        <div class="main-content">
+            <section class="about active section" id="about">
+                <div class="container">
+                    <div class="row">
+                        <div class="section-title padd-15">
+                            <h2>About Me</h2>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="about-content padd-15">
+                            <div class="row">
+                                <div class="about-text padd-15">
+                                    <h3>I'am Charulatha and <span>MCA Student</span></h3>
+                                    <p>A motivated student aspiring to start my career as a Python Developer. I have knowledge of Python programming, manual testing, and experience using JIRA for bug tracking. I am also familiar with front-end technologies, C, and have an intermediate understanding of Java. I am eager to learn, grow, and apply my skills in a professional environment.</p>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="personal-info padd-15">
+                                    <div class="row">
+                                        <div class="info-item padd-15">
+                                            <p>Birthday : <span>4th march 2004</span></p>
+                                        </div>
+                                        <div class="info-item padd-15">
+                                            <p>Age : <span>21</span></p>
+                                        </div>
+                                         <div class="info-item padd-15">
+                                            <p>Degree : <span>MCA</span></p>
+                                        </div>
+                                        <div class="info-item padd-15">
+                                            <p>City : <span>Coimbatore</span></p>
+                                        </div>
+                                        <div class="info-item padd-15">
+                                            <p>GitHub : <a href="https://github.com/your-CharulathaNathan" target="_blank"><span>github/CharulathaNathan</span></a></p>
+                                        </div>
+                                         <div class="info-item padd-15">
+                                            <p>Interests: : <span> Coding, Cooking</span></p>
+                                        </div>
+                                        <div class="info-item padd-15">
+                                            <p>Strengths : <span>Adaptable, Quick Learner</span></p>
+                                        </div>
+                                        <div class="info-item padd-15">
+                                            <p>Linked In : <a href="https://www.linkedin.com/in/charulatha-s-891253264/" target="_blank"><span>linkedin.com/in/charulatha</span></a></p>
+                                        </div>
+                                        <div class="info-item padd-15">
+                                            <p>Email : <a href="mailto:charulatha.nathan@gmail.com" ><span>charulatha.nathan@gmail.com</span></a></p>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="row">
+                                        <div class="buttons padd-15">
+                                            <a href="contact.html" data-section-index="1" class="btn-hire hire-me">Hire Me</a>
+                                        </div>
+                                    </div>
+                                </div>
+                              
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <div class="style-switcher">
+        <div class="style-switcher-toggler s-icon">
+            <i class="fas fa-cog fa-spin"></i>
+        </div>
+        <div class="day-night s-icon">
+            <i class="fas"></i>
+        </div>
+        <h4>Theme Colors</h4>
+        <div class="colors">
+            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
+            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
+            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
+            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
+            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+        </div>
+    </div>
+<script src="js/style-switcher.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

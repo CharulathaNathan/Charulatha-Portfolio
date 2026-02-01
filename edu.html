@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="css/edu.css">
+<!--<link rel="stylesheet" href="css/skins/color-1.css">-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+<link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
+<link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
+<link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
+<link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
+<link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled>
+<link rel="stylesheet" href="css/style-switcher.css">
+
+<script>
+(function () {
+    const theme = localStorage.getItem("theme");
+    const color = localStorage.getItem("color");
+
+    if (theme === "light") {
+      document.documentElement.classList.remove("dark");
+      document.documentElement.classList.add("light");
+    } else {
+      document.documentElement.classList.add("dark");
+      document.documentElement.classList.remove("light");
+    }
+
+    if (color) {
+      document.documentElement.setAttribute("data-color", color);
+    }
+  })();
+
+</script>
+
+</head>
+<body>
+    <div class="main-container">
+        <div class="aside">
+            <div class="logo">
+                <a href="#"><span>C</span>haru</a>
+            </div>
+            <div class="nav-toggler">
+                <span></span>
+            </div>
+            <ul class="nav">
+                <li><a href="index.html"><i class="fa fa-home"></i>Home</a></li>
+                <li><a href="about.html"><i class="fa fa-user"></i>About</a></li>
+                <li><a href="edu.html"  class="active"><i class="fa fa-graduation-cap"></i>Education</a></li>
+                <li><a href="skills.html"><i class="fa fa-list"></i>Skills</a></li>
+                <li><a href="projects.html"><i class="fa fa-briefcase"></i>Projects</a></li>
+                <li><a href="contact.html"><i class="fa fa-comments"></i>Contact</a></li>
+            </ul>
+        </div>
+        <div class="main-content">
+           <section class="edu active section" id="edu">
+                <div class="container">
+                    <div class="row">
+                        <div class="section-title padd-15">
+                            <h2>Education</h2>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="edu-content padd-15">
+                            <div class="row padd-15">
+                                <div class="edu-list padd-15">
+                                    <div class="edu-item">
+                                        <div class="edu-details">
+                                        <h3>
+                                            Post Graduation
+                                            <span class="year"><i class="fa fa-calendar"></i>2024 - 2026</span>
+                                        </h3>
+                                        <p class="course">Master of Computer Applications (MCA)</p>
+                                        <p class="college">Sri Venkateswara College ofComputer Applications and Management</p>
+                                        <p>Coimbatore</p>
+                                        <p class="percentage">percentage: Pursuing</p>
+                                        </div>
+                                        <div class="edu-img padd-15">
+                                            <img src="images/Education/sri.jpg" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="edu-item padd-15">
+                                        <div class="edu-details">
+                                        <h3>
+                                            Under Graduation
+                                            <span class="year"><i class="fa fa-calendar"></i>2021 - 2024</span>
+                                        </h3>
+                                        <p class="course">Bachelor of Commerce with Computer Applications (BCom(CA))</p>
+                                        <p class="college">Dr. Umayal Ramanathan College for Women</p>
+                                        <p>Karaikudi</p>
+                                        <p class="percentage">percentage: 76%</p>
+                                        </div>
+                                        <div class="edu-img padd-15">
+                                            <img src="images/Education/Umayal.jpg" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="edu-item padd-15">
+                                        <div class="edu-details">
+                                        <h3>
+                                            HSC
+                                            <span class="year"><i class="fa fa-calendar"></i>2019 - 2021</span>
+                                        </h3>
+                                        <p class="course">Commerce Field</p>
+                                        <p class="college">Pari Vallal Matriculation Higher Secondary School</p>
+                                        <p>Singampunari</p>
+                                        <p class="percentage">percentage: 91%</p>
+                                        </div>
+                                        <div class="edu-img padd-15">
+                                            <img src="images/Education/Pari.jpg" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="edu-item padd-15">
+                                        <div class="edu-details">
+                                        <h3>
+                                            SSLC
+                                            <span class="year"><i class="fa fa-calendar"></i>2018 - 2019</span>
+                                        </h3>
+                                        <p class="college">Pari Vallal Matriculation Higher Secondary School</p>
+                                        <p>Singampunari</p>
+                                        <p class="percentage">percentage: 87%</p>
+                                        </div>
+                                        <div class="edu-img padd-15">
+                                            <img src="images/Education/pari.jpg" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+           </section>
+        </div>
+    </div>
+    <div class="style-switcher">
+        <div class="style-switcher-toggler s-icon">
+            <i class="fas fa-cog fa-spin"></i>
+        </div>
+        <div class="day-night s-icon">
+            <i class="fas"></i>
+        </div>
+        <h4>Theme Colors</h4>
+        <div class="colors">
+            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
+            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
+            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
+            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
+            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+        </div>
+    </div>
+<script src="js/style-switcher.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

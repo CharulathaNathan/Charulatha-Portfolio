@@ -1,0 +1,341 @@
+<!--
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Skills</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#0f0f0f;
+  color:#fff;
+}
+.skills-section{
+  padding:60px 40px;
+}
+.skills-box{
+  background:#1c1c1c;
+  border-radius:20px;
+  padding:40px;
+}
+.skills-box h2{
+  text-align:center;
+  font-size:32px;
+  margin-bottom:40px;
+}
+.skills-flex{
+  display:flex;
+  gap:40px;
+  flex-wrap:wrap;
+}
+.skills-column{
+  flex:1;
+  min-width:280px;
+}
+.skills-column h3{
+  margin:20px 0 15px;
+  color:#ff9800;
+}
+.skill{
+  margin-bottom:15px;
+}
+.skill span{
+  display:block;
+  margin-bottom:6px;
+}
+.progress{
+  width:100%;
+  height:12px;
+  background:#333;
+  border-radius:20px;
+  overflow:hidden;
+}
+.progress div{
+  height:100%;
+  background:linear-gradient(90deg,#ff9800,#ff5722);
+}
+.soft-box{
+  min-height:100vh;
+}
+.soft-flex{
+  display:flex;
+  flex-wrap:wrap;
+  gap:30px;
+  justify-content:center;
+  align-items:center;
+}
+.soft-skill{
+  flex:1 1 40%;
+  background:#222;
+  padding:40px;
+  text-align:center;
+  font-size:22px;
+  border-radius:18px;
+  transition:0.3s;
+}
+.soft-skill:hover{
+  background:#2a2a2a;
+  transform:translateY(-8px);
+}
+@media(max-width:768px){
+  .skills-flex{flex-direction:column;}
+  .soft-skill{flex:1 1 100%;}
+}
+</style>
+</head>
+<body>
+
+<section class="skills-section">
+  <div class="skills-box">
+    <h2>Technical Skills</h2>
+    <div class="skills-flex">
+      <div class="skills-column">
+        <h3>Testing Skills</h3>
+        <div class="skill"><span>Manual Testing</span><div class="progress"><div style="width:85%"></div></div></div>
+        <div class="skill"><span>Test Case Preparation</span><div class="progress"><div style="width:80%"></div></div></div>
+        <div class="skill"><span>Bug Report</span><div class="progress"><div style="width:78%"></div></div></div>
+        <div class="skill"><span>RTM</span><div class="progress"><div style="width:70%"></div></div></div>
+        <h3>Core Programming</h3>
+        <div class="skill"><span>Python</span><div class="progress"><div style="width:90%"></div></div></div>
+        <div class="skill"><span>C</span><div class="progress"><div style="width:85%"></div></div></div>
+        <div class="skill"><span>Java</span><div class="progress"><div style="width:70%"></div></div></div>
+      </div>
+      <div class="skills-column">
+        <h3>Front End</h3>
+        <div class="skill"><span>HTML</span><div class="progress"><div style="width:95%"></div></div></div>
+        <div class="skill"><span>CSS</span><div class="progress"><div style="width:85%"></div></div></div>
+        <div class="skill"><span>JavaScript</span><div class="progress"><div style="width:40%"></div></div></div>
+        <h3>Tools</h3>
+        <p>Jira, Git, VS Code, MS-Office, Canva, Power BI</p>
+        <h3>Databases</h3>
+        <p>MySQL, MongoDB</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="skills-section">
+  <div class="skills-box soft-box">
+    <h2>Soft Skills</h2>
+    <div class="soft-flex">
+      <div class="soft-skill">Quick Learner</div>
+      <div class="soft-skill">Adaptability</div>
+      <div class="soft-skill">Communication</div>
+      <div class="soft-skill">Presentation Skills</div>
+      <div class="soft-skill">Problem Solving</div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
+
+-->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="css/skills.css">
+<!--<link rel="stylesheet" href="css/skins/color-1.css">-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+<link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
+<link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
+<link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
+<link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
+<link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled>
+<link rel="stylesheet" href="css/style-switcher.css">
+
+<script>
+(function () {
+    const theme = localStorage.getItem("theme");
+    const color = localStorage.getItem("color");
+
+    if (theme === "light") {
+      document.documentElement.classList.remove("dark");
+      document.documentElement.classList.add("light");
+    } else {
+      document.documentElement.classList.add("dark");
+      document.documentElement.classList.remove("light");
+    }
+
+    if (color) {
+      document.documentElement.setAttribute("data-color", color);
+    }
+  })();
+
+</script>
+
+</head>
+<body>
+    <div class="main-container">
+        <div class="aside">
+            <div class="logo">
+                <a href="#"><span>C</span>haru</a>
+            </div>
+            <div class="nav-toggler">
+                <span></span>
+            </div>
+            <ul class="nav">
+                <li><a href="index.html"><i class="fa fa-home"></i>Home</a></li>
+                <li><a href="about.html"><i class="fa fa-user"></i>About</a></li>
+                <li><a href="edu.html"><i class="fa fa-graduation-cap"></i>Education</a></li>
+                <li><a href="skills.html"  class="active"><i class="fa fa-list"></i>Skills</a></li>
+                <li><a href="projects.html"><i class="fa fa-briefcase"></i>Projects</a></li>
+                <li><a href="contact.html"><i class="fa fa-comments"></i>Contact</a></li>
+            </ul>
+        </div>
+        <div class="main-content">
+           <section class="skills active section" id="skills">
+                <div class="container">
+                    <div class="row">
+                        <div class="section-title padd-15">
+                            <h2>Skills</h2>
+                        </div>
+                    </div>
+                    <div class="row">
+                      <div class="tech-part padd-15">
+                        <h3 class="title">Technical Skills</h3>
+                        <div class="row">
+
+                          <div class="box">
+                            <div class="box-in shadow-dark">
+                          <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>HTML</h5>
+                            <div class="progress">
+                               <div class="progress-in" style="width: 90%;"></div>
+                               <div class="skill-percent">90%</div>
+                            </div>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>CSS</h5>
+                            <div class="progress">
+                               <div class="progress-in" style="width: 90%;"></div>
+                               <div class="skill-percent">90%</div>
+                            </div>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>JS</h5>
+                            <div class="progress">
+                               <div class="progress-in" style="width: 5%;"></div>
+                               <div class="skill-percent">5%</div>
+                            </div>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>PYTHON</h5>
+                            <div class="progress">
+                               <div class="progress-in" style="width: 85%;"></div>
+                               <div class="skill-percent">85%</div>
+                            </div>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>C-PROGRAM</h5>
+                            <div class="progress">
+                               <div class="progress-in" style="width: 95%;"></div>
+                               <div class="skill-percent">95%</div>
+                            </div>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>JAVA</h5>
+                            <div class="progress">
+                               <div class="progress-in" style="width: 70%;"></div>
+                               <div class="skill-percent">70%</div>
+                            </div>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>Testing Skills</h5>
+                            <div class="progress">
+                               <div class="progress-in" style="width: 85%;"></div>
+                               <div class="skill-percent">85%</div>
+                            </div>
+                          </div>
+                          </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="soft-part padd-15">
+                        <h3 class="title">Soft Skills</h3>
+                         <div class="row">
+                          <div class="box">
+                            <div class="box-in shadow-dark">
+                          <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>Adaptability</h5>
+                            <p>I easily adjust to new circumstances.</p>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>Quick Learner</h5>
+                            <p>I learn quickly and adapt easily to new situations.</p>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>Communication</h5>
+                            <p>I communicate clearly and listen to others well.</p>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>Team Worker</h5>
+                            <p>I work well with others and support team goals.</p>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>Time Management</h5>
+                            <p>I manage my time well and complete tasks on time</p>
+                          </div>
+                           <div class="skill-item padd-15">
+                            <div class="circle-dot"></div>
+                            <h5>Leadership</h5>
+                            <p>I motivate and guide others when needed</p>
+                          </div>
+                          </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+           </section>
+        </div>
+    </div>
+     <div class="style-switcher">
+        <div class="style-switcher-toggler s-icon">
+            <i class="fas fa-cog fa-spin"></i>
+        </div>
+        <div class="day-night s-icon">
+            <i class="fas"></i>
+        </div>
+        <h4>Theme Colors</h4>
+        <div class="colors">
+            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
+            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
+            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
+            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
+            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+        </div>
+    </div>
+<script src="js/style-switcher.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

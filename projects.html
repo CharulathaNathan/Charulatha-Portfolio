@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="css/projects.css">
+<!--<link rel="stylesheet" href="css/skins/color-1.css">-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+<link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
+<link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
+<link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
+<link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
+<link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled>
+<link rel="stylesheet" href="css/style-switcher.css">
+
+<script>
+(function () {
+    const theme = localStorage.getItem("theme");
+    const color = localStorage.getItem("color");
+
+    if (theme === "light") {
+      document.documentElement.classList.remove("dark");
+      document.documentElement.classList.add("light");
+    } else {
+      document.documentElement.classList.add("dark");
+      document.documentElement.classList.remove("light");
+    }
+
+    if (color) {
+      document.documentElement.setAttribute("data-color", color);
+    }
+  })();
+
+</script>
+
+</head>
+<body>
+    <div class="main-container">
+        <div class="aside">
+            <div class="logo">
+                <a href="#"><span>C</span>haru</a>
+            </div>
+            <div class="nav-toggler">
+                <span></span>
+            </div>
+            <ul class="nav">
+                <li><a href="index.html"><i class="fa fa-home"></i>Home</a></li>
+                <li><a href="about.html"><i class="fa fa-user"></i>About</a></li>
+                <li><a href="edu.html"><i class="fa fa-graduation-cap"></i>Education</a></li>
+                <li><a href="skills.html"><i class="fa fa-list"></i>Skills</a></li>
+                <li><a href="projects.html" class="active"><i class="fa fa-briefcase"></i>Projects</a></li>
+                <li><a href="contact.html"><i class="fa fa-comments"></i>Contact</a></li>
+            </ul>
+        </div>
+        <div class="main-content">
+           <section class="projects active section" id="projects">
+                <div class="container">
+                    <div class="row">
+                        <div class="section-title padd-15">
+                            <h2>Projects</h2>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="projects-item padd-15">
+                            <div class="projects-item-inner padd-15">
+                                <div class="icon">
+                                    <i class="fa-solid fa-address-card"></i>
+                                </div>
+                                <h4>Personal Portfolio</h4>
+                                <p>A responsive Personal Portfolio Website developed using HTML, CSS, and JavaScript to present my profile, education, technical skills, projects, and contact details. The website features a modern UI, smooth navigation, and integrates GitHub and LinkedIn links to highlight my professional work.</p>
+                            </div>
+                        </div>
+                        <div class="projects-item padd-15">
+                            <div class="projects-item-inner padd-15">
+                                <div class="icon">
+                                    <i class="fa-solid fa-bug"></i>
+                                </div>
+                                <h4>Manual Testing</h4>
+                                <p>Manual Testing project performed on the Tricentis Demo Web Shop application. The project includes Requirement Traceability Matrix (RTM), traditional and user story–based test cases, BDD scenarios, detailed bug reports, and Jira burn down and burn up charts to track testing progress.</p>                                
+                            </div>
+                        </div>
+                        <div class="projects-item padd-15">
+                            <div class="projects-item-inner padd-15">
+                                <div class="icon">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </div>
+                                <h4>Youtube Clone(In Progress)</h4>
+                                <p>A responsive YouTube Clone web application built using React.js that replicates core features of YouTube, including video browsing, searching, and playback. The application provides a modern UI and smooth user experience similar to the original platform.</p>
+                            </div>
+                        </div>
+                <!--    <div class="projects-item padd-15">
+                            <div class="projects-item-inner padd-15">
+                                <div class="icon">
+                                    <i class="fa-solid fa-cloud-sun"></i> 
+                                </div>
+                                <h4>Weather App</h4>
+                                <p>A Weather Application built using HTML, CSS, and JavaScript that integrates a public weather API to display real-time weather information such as temperature, humidity, and weather conditions based on user-searched locations.</p>
+                            </div>
+                        </div>   -->
+                        <div class="projects-item padd-15">
+                            <div class="projects-item-inner padd-15">
+                                <div class="icon">
+                                    <i class="fa-solid fa-brain"></i>
+                                </div>
+                                <h4>Mood Mirror(Idea)</h4>
+                                <p>Real-time emotion detection system using facial expression recognition and laptop camera analysis to identify user mood, display emojis and messages, promote workplace emotional awareness, ensure privacy-focused design, and enable user-friendly interaction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+           </section>
+        </div>
+    </div>
+    <div class="style-switcher">
+        <div class="style-switcher-toggler s-icon">
+            <i class="fas fa-cog fa-spin"></i>
+        </div>
+        <div class="day-night s-icon">
+            <i class="fas"></i>
+        </div>
+        <h4>Theme Colors</h4>
+        <div class="colors">
+            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
+            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
+            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
+            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
+            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+        </div>
+    </div>
+<script src="js/style-switcher.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
